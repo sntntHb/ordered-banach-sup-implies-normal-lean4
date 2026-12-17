@@ -1,0 +1,23 @@
+{
+  "title": "Resolution of Open Problem 3.2 (Ordered Banach Spaces)",
+  "description": "This directory contains a complete, self-contained, machine-checked affirmative resolution of Open Problem 3.2 (Parts 1 and 2) from:",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2409.19768",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
